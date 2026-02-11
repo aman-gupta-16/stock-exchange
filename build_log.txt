@@ -1,0 +1,22 @@
+
+> stock-exchange@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.7s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/stocks/[symbol]/page.tsx:5:24
+Type error: Cannot find module '@/components/ui/ButtonPlaceholder' or its corresponding type declarations.
+
+[0m [90m 3 |[39m [36mimport[39m { api } [36mfrom[39m [32m'@/services/api'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m [33mOrderBook[39m [36mfrom[39m [32m'@/components/OrderBook'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 5 |[39m [36mimport[39m { [33mButton[39m } [36mfrom[39m [32m'@/components/ui/ButtonPlaceholder'[39m[33m;[39m [90m// Will fix later if needed or just use html button[39m
+ [90m   |[39m                        [31m[1m^[22m[39m
+ [90m 6 |[39m
+ [90m 7 |[39m [90m// Using simple html button style for now as I didn't create a Button component yet, [39m
+ [90m 8 |[39m [90m// let's just use standard Tailwind classes.[39m[0m
+Next.js build worker exited with code: 1 and signal: null
